@@ -1,0 +1,42 @@
+
+/* ==========================================
+   NATHANAEL DESIGN SYSTEM
+   Theme Configuration
+========================================== */
+
+:root,
+[data-theme="midnight"] {
+  color-scheme: dark;
+
+  --color-background: #080D18;
+  --color-surface: #111C30;
+  --color-surface-secondary: #17243A;
+
+  --color-primary: #1685F8;
+  --color-primary-light: #45A7FF;
+
+  --color-text: #F5F8FF;
+  --color-text-secondary: #AAB7CA;
+
+  --color-border: rgba(255, 255, 255, 0.10);
+
+  --color-accent: #299BFF;
+}
+
+[data-theme="ivory"] {
+  color-scheme: light;
+
+  --color-background: #F5F3EE;
+  --color-surface: #FFFFFF;
+  --color-surface-secondary: #EAE6DC;
+
+  --color-primary: #A77D35;
+  --color-primary-light: #D0AC68;
+
+  --color-text: #1D1B18;
+  --color-text-secondary: #69645C;
+
+  --color-border: rgba(29, 27, 24, 0.12);
+
+  --color-accent: #B18A43;
+}

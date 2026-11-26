@@ -1,0 +1,215 @@
+
+{
+  "brand": {
+    "name": "NATHANAEL",
+    "tagline": "Technology. Built with vision.",
+    "description": "Independent technology solutions."
+  },
+  "navigation": {
+    "home": "Home",
+    "solutions": "Solutions",
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "INDEPENDENT TECHNOLOGY BRAND",
+    "title": "Building digital experiences with purpose.",
+    "description": "We design, develop and deliver digital solutions that help businesses turn ideas into meaningful technology.",
+    "primaryAction": "Explore our solutions",
+    "secondaryAction": "Meet the founder",
+    "availability": "Open to new opportunities"
+  },
+  "founder": {
+    "name": "Santiago Gómez Escocio",
+    "role": "Founder & Software Developer",
+    "attribution": "NATHANAEL by Santiago Gómez Escocio"
+  },
+  "theme": {
+    "midnight": "Midnight Blue",
+    "ivory": "Ivory Gold"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "navbar": {
+  "home": "Home",
+  "solutions": "Solutions",
+  "about": "About",
+  "projects": "Projects",
+  "contact": "Contact",
+  "contactAction": "Let's talk"
+},
+"solutions": {
+  "eyebrow": "OUR EXPERTISE",
+  "title": "Technology that moves businesses forward.",
+  "description": "We transform ideas into digital solutions through thoughtful engineering, innovative design and reliable technology.",
+  "services": [
+    {
+      "number": "01",
+      "title": "Custom Software Development",
+      "description": "Tailored software solutions designed to solve business challenges, streamline operations and support long-term growth.",
+      "features": ["Custom Applications", "Software Architecture", "API Development"]
+    },
+    {
+      "number": "02",
+      "title": "Web Development",
+      "description": "Modern, responsive and high-performance digital experiences that help brands establish a strong online presence.",
+      "features": ["Corporate Websites", "Web Applications", "Landing Pages"]
+    },
+    {
+      "number": "03",
+      "title": "Digital Transformation",
+      "description": "We help businesses modernize their operations through automation, digital tools and smarter workflows.",
+      "features": ["Process Automation", "Workflow Optimization", "Digital Integration"]
+    },
+    {
+      "number": "04",
+      "title": "Technology Consulting",
+      "description": "Strategic technical guidance to help businesses make informed decisions and build sustainable technology solutions.",
+      "features": ["Technical Strategy", "System Architecture", "Technology Advisory"]
+    }
+  ],
+  "cta": "Have a project in mind?",
+  "ctaAction": "Let's discuss it",
+  "learnMore": "Explore service"
+}
+,
+"about": {
+  "eyebrow": "THE PERSON BEHIND THE BRAND",
+  "title": "Engineering ideas into meaningful solutions.",
+  "description": "Technology is more than writing code. It is about understanding problems, creating opportunities and building solutions that make a difference.",
+  "founderLabel": "FOUNDER OF NATHANAEL",
+  "role": "Systems Engineer | Software Developer",
+  "bio": "I am Santiago Gómez Escocio, a Systems Engineer passionate about software development, technology and digital innovation. My background combines technical development, data analysis and business operations, allowing me to approach challenges from both an engineering and business perspective. Through NATHANAEL, I aim to turn ideas into reliable, scalable and meaningful digital solutions.",
+  "backgroundTitle": "A multidisciplinary background.",
+  "backgroundDescription": "My professional journey brings together software development, data-driven processes and business operations. This combination allows me to understand not only how technology works, but also how it creates value for organizations.",
+  "highlights": [
+    {
+      "title": "Software Development",
+      "description": "Building modern web experiences and developing software solutions using contemporary development technologies."
+    },
+    {
+      "title": "Data & Analytics",
+      "description": "Working with SQL Server, data structures and ETL processes to support business intelligence and informed decisions."
+    },
+    {
+      "title": "Business Operations",
+      "description": "Understanding operational processes, customer experience and team coordination in business environments."
+    },
+    {
+      "title": "Technical Leadership",
+      "description": "Combining technical knowledge, problem-solving and cross-functional collaboration to deliver meaningful outcomes."
+    }
+  ],
+  "technologiesTitle": "Technologies & Tools",
+  "skills": [
+    "React",
+    "JavaScript",
+    "TypeScript",
+    "Next.js",
+    "HTML5",
+    "CSS3",
+    "Tailwind CSS",
+    "SQL Server",
+    "Git",
+    "GitHub",
+    "REST APIs",
+    "Vite"
+  ],
+  "availabilityLabel": "OPEN TO NEW OPPORTUNITIES",
+  "availabilityTitle": "Let's build something meaningful.",
+  "availabilityDescription": "Open to professional opportunities, collaborations and challenging projects.",
+  "availabilityAction": "Get in touch"
+},
+
+"projects": {
+  "eyebrow": "SELECTED WORK",
+  "title": "Building ideas into reality.",
+  "description": "A selection of entrepreneurial initiatives and personal development projects reflecting my approach to technology, problem-solving and continuous growth.",
+  "cta": "Let's work together",
+  "xype": {
+    "name": "XYPE",
+    "category": "VENTURE DEVELOPMENT",
+    "subtitle": "Technology, strategy & entrepreneurship",
+    "description": "An entrepreneurial venture focused on building and developing business opportunities through strategic thinking, technology and digital innovation. My involvement combines product vision, web development and the technical foundations behind the platform.",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Product Development"
+    ]
+  },
+  "personal": {
+    "name": "Personal Development",
+    "category": "SOFTWARE ENGINEERING",
+    "subtitle": "Independent projects & technical exploration",
+    "description": "A continuous journey of building digital products, developing web experiences and exploring modern technologies. These projects strengthen my skills in software engineering, frontend development, databases and practical problem-solving.",
+    "tags": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "SQL",
+      "Software Development"
+    ]
+  }
+},
+
+"experience": {
+  "eyebrow": "PROFESSIONAL EXPERIENCE",
+  "title": "Experience built through technology and people.",
+  "description": "My professional background combines data analysis, technical problem-solving, customer experience and team leadership across different business environments.",
+  "educationLabel": "EDUCATION",
+  "educationTitle": "Systems Engineering",
+  "educationDescription": "Academic background in systems engineering, complemented by practical experience in technology and software development.",
+  "cta": "Get in touch",
+  "entries": [
+    {
+      "company": "Tigo / Millicom",
+      "period": "PROFESSIONAL EXPERIENCE",
+      "role": "Data Analysis & Backend Channels",
+      "description": "Worked with SQL Server and ETL processes to support commercial intelligence, data organization and the development of structured information for business analysis.",
+      "skills": [
+        "SQL Server",
+        "ETL Processes",
+        "Data Analysis",
+        "Commercial Intelligence"
+      ]
+    },
+    {
+      "company": "Walmart",
+      "period": "PROFESSIONAL EXPERIENCE",
+      "role": "Customer Service Supervisor",
+      "description": "Supported customer service operations for US-based customers, including agent follow-up, performance monitoring and operational coordination. My broader experience also includes bilingual customer service and team leadership.",
+      "skills": [
+        "Customer Experience",
+        "Team Supervision",
+        "Bilingual Communication",
+        "Operations"
+      ]
+    }
+  ]
+},
+"contact": {
+  "eyebrow": "GET IN TOUCH",
+  "title": "Let's build something meaningful together.",
+  "description": "Whether you are looking for a technology partner, need a digital solution for your business, or want to explore a professional opportunity, I'd be glad to hear from you.",
+  "emailAddress": "YOUR_EMAIL@example.com",
+  "cta": "Start a conversation",
+  "availabilityLabel": "OPEN TO OPPORTUNITIES",
+  "availability": "Available for projects, collaborations and remote professional opportunities.",
+  "footer": "© 2026 NATHANAEL. All rights reserved.",
+  "location": "Based in Medellín, Colombia · Working worldwide"
+},
+"founderLabel": "FOUNDER & DEVELOPER",
+"founderRole": "Founder & Software Developer",
+"floatingTitle": "Software Development",
+"floatingDescription": "Engineering digital solutions",
+"scrollLabel": "SCROLL TO EXPLORE"
+
+
+
+}

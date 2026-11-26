@@ -1,0 +1,215 @@
+
+{
+  "brand": {
+    "name": "NATHANAEL",
+    "tagline": "Tecnología. Construida con visión.",
+    "description": "Soluciones tecnológicas independientes."
+  },
+  "navigation": {
+    "home": "Inicio",
+    "solutions": "Soluciones",
+    "about": "Nosotros",
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "eyebrow": "MARCA TECNOLÓGICA INDEPENDIENTE",
+    "title": "Construyendo experiencias digitales con propósito.",
+    "description": "Diseñamos, desarrollamos y entregamos soluciones digitales que ayudan a las empresas a transformar ideas en tecnología de valor.",
+    "primaryAction": "Explorar soluciones",
+    "secondaryAction": "Conocer al fundador",
+    "availability": "Abiertos a nuevas oportunidades"
+  },
+  "founder": {
+    "name": "Santiago Gómez Escocio",
+    "role": "Fundador y Desarrollador de Software",
+    "attribution": "NATHANAEL por Santiago Gómez Escocio"
+  },
+  "theme": {
+    "midnight": "Azul Medianoche",
+    "ivory": "Marfil y Dorado"
+  },
+  "language": {
+    "label": "Idioma"
+  },
+  "navbar": {
+  "home": "Inicio",
+  "solutions": "Soluciones",
+  "about": "Nosotros",
+  "projects": "Proyectos",
+  "contact": "Contacto",
+  "contactAction": "Hablemos"
+},
+"solutions": {
+  "eyebrow": "NUESTRA EXPERIENCIA",
+  "title": "Tecnología que impulsa el crecimiento de los negocios.",
+  "description": "Transformamos ideas en soluciones digitales mediante ingeniería estratégica, diseño innovador y tecnología confiable.",
+  "services": [
+    {
+      "number": "01",
+      "title": "Desarrollo de Software a Medida",
+      "description": "Soluciones de software diseñadas para resolver desafíos empresariales, optimizar operaciones y respaldar el crecimiento.",
+      "features": ["Aplicaciones Personalizadas", "Arquitectura de Software", "Desarrollo de API"]
+    },
+    {
+      "number": "02",
+      "title": "Desarrollo Web",
+      "description": "Experiencias digitales modernas, adaptables y de alto rendimiento que fortalecen la presencia online de las marcas.",
+      "features": ["Sitios Corporativos", "Aplicaciones Web", "Landing Pages"]
+    },
+    {
+      "number": "03",
+      "title": "Transformación Digital",
+      "description": "Ayudamos a las empresas a modernizar sus operaciones mediante automatización, herramientas digitales y flujos inteligentes.",
+      "features": ["Automatización de Procesos", "Optimización de Flujos", "Integración Digital"]
+    },
+    {
+      "number": "04",
+      "title": "Consultoría Tecnológica",
+      "description": "Orientación técnica estratégica para tomar decisiones informadas y construir soluciones tecnológicas sostenibles.",
+      "features": ["Estrategia Técnica", "Arquitectura de Sistemas", "Asesoría Tecnológica"]
+    }
+  ],
+  "cta": "¿Tienes un proyecto en mente?",
+  "ctaAction": "Hablemos",
+  "learnMore": "Explorar servicio"
+}
+,
+"about": {
+  "eyebrow": "LA PERSONA DETRÁS DE LA MARCA",
+  "title": "Transformando ideas en soluciones con propósito.",
+  "description": "La tecnología es mucho más que escribir código. Se trata de comprender problemas, crear oportunidades y desarrollar soluciones que generen impacto.",
+  "founderLabel": "FUNDADOR DE NATHANAEL",
+  "role": "Ingeniero de Sistemas | Desarrollador de Software",
+  "bio": "Soy Santiago Gómez Escocio, Ingeniero de Sistemas apasionado por el desarrollo de software, la tecnología y la innovación digital. Mi trayectoria combina desarrollo tecnológico, análisis de datos y operaciones empresariales, permitiéndome abordar desafíos desde una perspectiva tanto técnica como estratégica. A través de NATHANAEL, busco transformar ideas en soluciones digitales confiables, escalables y con propósito.",
+  "backgroundTitle": "Una trayectoria multidisciplinaria.",
+  "backgroundDescription": "Mi experiencia profesional integra desarrollo de software, procesos orientados a datos y operaciones empresariales. Esta combinación me permite comprender no solamente cómo funciona la tecnología, sino también cómo genera valor para las organizaciones.",
+  "highlights": [
+    {
+      "title": "Desarrollo de Software",
+      "description": "Creación de experiencias web modernas y desarrollo de soluciones utilizando tecnologías actuales."
+    },
+    {
+      "title": "Datos y Analítica",
+      "description": "Trabajo con SQL Server, estructuras de datos y procesos ETL para inteligencia de negocios y toma de decisiones."
+    },
+    {
+      "title": "Operaciones Empresariales",
+      "description": "Comprensión de procesos operativos, experiencia del cliente y coordinación de equipos en entornos empresariales."
+    },
+    {
+      "title": "Liderazgo Técnico",
+      "description": "Integración de conocimientos técnicos, resolución de problemas y colaboración entre equipos."
+    }
+  ],
+  "technologiesTitle": "Tecnologías y Herramientas",
+  "skills": [
+    "React",
+    "JavaScript",
+    "TypeScript",
+    "Next.js",
+    "HTML5",
+    "CSS3",
+    "Tailwind CSS",
+    "SQL Server",
+    "Git",
+    "GitHub",
+    "REST APIs",
+    "Vite"
+  ],
+  "availabilityLabel": "ABIERTO A NUEVAS OPORTUNIDADES",
+  "availabilityTitle": "Construyamos algo significativo.",
+  "availabilityDescription": "Abierto a oportunidades profesionales, colaboraciones y proyectos desafiantes.",
+  "availabilityAction": "Hablemos"
+},
+
+"projects": {
+  "eyebrow": "PROYECTOS DESTACADOS",
+  "title": "Transformando ideas en realidad.",
+  "description": "Una selección de iniciativas empresariales y proyectos personales que reflejan mi enfoque hacia la tecnología, la resolución de problemas y el crecimiento continuo.",
+  "cta": "Trabajemos juntos",
+  "xype": {
+    "name": "XYPE",
+    "category": "DESARROLLO EMPRESARIAL",
+    "subtitle": "Tecnología, estrategia y emprendimiento",
+    "description": "Una iniciativa empresarial enfocada en construir y desarrollar oportunidades de negocio mediante pensamiento estratégico, tecnología e innovación digital. Mi participación combina visión de producto, desarrollo web y las bases tecnológicas de la plataforma.",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Desarrollo de producto"
+    ]
+  },
+  "personal": {
+    "name": "Desarrollo Personal",
+    "category": "INGENIERÍA DE SOFTWARE",
+    "subtitle": "Proyectos independientes y exploración tecnológica",
+    "description": "Un proceso continuo de creación de productos digitales, desarrollo de experiencias web y exploración de tecnologías modernas. Estos proyectos fortalecen mis habilidades en ingeniería de software, desarrollo frontend, bases de datos y resolución práctica de problemas.",
+    "tags": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "SQL",
+      "Desarrollo de software"
+    ]
+  }
+},
+
+"experience": {
+  "eyebrow": "EXPERIENCIA PROFESIONAL",
+  "title": "Experiencia construida a través de la tecnología y las personas.",
+  "description": "Mi trayectoria profesional combina análisis de datos, resolución de problemas técnicos, experiencia del cliente y liderazgo de equipos en diferentes entornos empresariales.",
+  "educationLabel": "FORMACIÓN ACADÉMICA",
+  "educationTitle": "Ingeniería de Sistemas",
+  "educationDescription": "Formación académica en ingeniería de sistemas, complementada con experiencia práctica en tecnología y desarrollo de software.",
+  "cta": "Ponte en contacto",
+  "entries": [
+    {
+      "company": "Tigo / Millicom",
+      "period": "EXPERIENCIA PROFESIONAL",
+      "role": "Analista de Datos de Canales Backend",
+      "description": "Trabajo con SQL Server y procesos ETL para respaldar la inteligencia comercial, la organización de datos y el desarrollo de información estructurada para el análisis empresarial.",
+      "skills": [
+        "SQL Server",
+        "Procesos ETL",
+        "Análisis de datos",
+        "Inteligencia comercial"
+      ]
+    },
+    {
+      "company": "Walmart",
+      "period": "EXPERIENCIA PROFESIONAL",
+      "role": "Supervisor de Atención al Cliente",
+      "description": "Apoyo a las operaciones de atención al cliente para usuarios de Estados Unidos, incluyendo seguimiento de agentes, supervisión del desempeño y coordinación operativa. Mi trayectoria también incluye atención bilingüe y liderazgo de equipos.",
+      "skills": [
+        "Experiencia del cliente",
+        "Supervisión de equipos",
+        "Comunicación bilingüe",
+        "Operaciones"
+      ]
+    }
+  ]
+},
+"contact": {
+  "eyebrow": "HABLEMOS",
+  "title": "Construyamos algo significativo juntos.",
+  "description": "Si buscas un aliado tecnológico, necesitas una solución digital para tu empresa o quieres explorar una oportunidad profesional, estaré encantado de escucharte.",
+  "emailAddress": "YOUR_EMAIL@example.com",
+  "cta": "Iniciemos una conversación",
+  "availabilityLabel": "ABIERTO A OPORTUNIDADES",
+  "availability": "Disponible para proyectos, colaboraciones y oportunidades profesionales remotas.",
+  "footer": "© 2026 NATHANAEL. Todos los derechos reservados.",
+  "location": "Medellín, Colombia · Trabajando para el mundo"
+},
+"founderLabel": "FUNDADOR Y DESARROLLADOR",
+"founderRole": "Fundador y desarrollador de software",
+"floatingTitle": "Desarrollo de software",
+"floatingDescription": "Ingeniería de soluciones digitales",
+"scrollLabel": "DESLIZA PARA EXPLORAR"
+
+
+
+}
