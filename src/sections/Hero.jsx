@@ -1,12 +1,6 @@
-
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import {
-  ArrowDown,
-  ArrowUpRight,
-  Code2,
-  Sparkles,
-} from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 function Hero() {
   const { t } = useTranslation();
@@ -21,7 +15,6 @@ function Hero() {
       className="relative flex min-h-screen items-center justify-center overflow-hidden px-5 pb-24 pt-32 sm:px-8 lg:px-12"
     >
       <div className="relative mx-auto grid w-full max-w-[1240px] items-center justify-items-center gap-14 lg:grid-cols-2 lg:gap-20 xl:gap-24">
-
         {/* TEXT CONTENT */}
         <motion.div
           initial={{ opacity: 0, y: 25 }}
@@ -84,43 +77,32 @@ function Hero() {
           initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, delay: 0.2 }}
-          className="relative mx-auto w-full max-w-[490px] px-5 sm:px-7"
+          className="relative mx-auto flex w-full max-w-[490px] items-center justify-center px-5 sm:px-7"
         >
           {/* Outer frame */}
-          <div className="absolute inset-0 rounded-[2rem] border border-[var(--color-primary)]/30" />
+          <div className="pointer-events-none absolute inset-x-5 inset-y-0 rounded-[2rem] border border-[var(--color-primary)]/30 sm:inset-x-7" />
 
-          {/* Portrait and information card */}
-          <div className="relative m-3 overflow-hidden rounded-[1.5rem] border border-[var(--color-border)] bg-[var(--color-surface)] shadow-2xl">
-
-            <div className="aspect-[4/4.5] w-full overflow-hidden">
+          {/* Portrait and compact integrated base */}
+          <div className="relative m-3 flex w-full flex-col overflow-hidden rounded-[1.5rem] border border-[var(--color-border)] bg-[var(--color-surface)] shadow-2xl">
+            <div className="relative aspect-[4/4.9] w-full overflow-hidden">
               <img
-                src="/public/images/founder.jpeg"
+                src="/images/founder.jpeg"
                 alt="Santiago Gómez Cossio, founder of NATHANAEL"
-                className="h-full w-full object-cover object-center"
+                className="h-full w-full object-cover object-[50%_20%]"
               />
+              {/* Soft edge fade into the base */}
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-[var(--color-surface)]/80 to-transparent" />
             </div>
 
-            <div className="border-t border-[var(--color-border)] bg-[var(--color-surface)] px-6 py-7 text-center sm:px-8">
-            
+            {/* Compact subtle base */}
+            <div className="relative flex h-14 w-full shrink-0 items-center justify-center border-t border-[var(--color-primary)]/15 bg-gradient-to-b from-[var(--color-primary)]/12 to-[var(--color-surface)] px-6 sm:h-16">
+              <span className="h-[3px] w-8 rounded-full bg-[var(--color-primary)]/40" />
             </div>
           </div>
-
         </motion.div>
       </div>
-
-      {/* SCROLL INDICATOR */}
-      <a
-        href="#solutions"
-        className="absolute bottom-7 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-[var(--color-text-secondary)] transition-colors hover:text-[var(--color-primary)] lg:flex"
-      >
-        <span className="text-[9px] tracking-[0.25em]">
-          {t("").toUpperCase()}
-        </span>
-
-        <ArrowDown size={16} className="animate-bounce" />
-      </a>
     </section>
   );
-} 
+}
 
 export default Hero;

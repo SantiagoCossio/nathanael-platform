@@ -1,52 +1,48 @@
-
 @import "tailwindcss";
 @import "./styles/themes.css";
 
-:root {
-  font-family: "Manrope", sans-serif;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-}
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+  html {
+    scroll-behavior: smooth;
+  }
 
-html {
-  scroll-behavior: smooth;
-}
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    font-family: "Manrope", sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    background: var(--color-background);
+    color: var(--color-text);
+    transition:
+      background-color 300ms ease,
+      color 300ms ease;
+  }
 
-body {
-  min-width: 320px;
-  min-height: 100vh;
+  button,
+  input,
+  textarea {
+    font: inherit;
+  }
 
-  background: var(--color-background);
-  color: var(--color-text);
+  button {
+    cursor: pointer;
+  }
 
-  transition:
-    background-color 300ms ease,
-    color 300ms ease;
-}
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
 
-button,
-input,
-textarea {
-  font: inherit;
-}
-
-button {
-  cursor: pointer;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-::selection {
-  background: var(--color-primary);
-  color: white;
+  ::selection {
+    background: var(--color-primary);
+    color: white;
+  }
 }
