@@ -99,7 +99,7 @@ function About() {
               {/* Social Links */}
               <div className="mt-8 flex flex-wrap gap-2.5 pt-2">
                 <a
-                  href="https://www.linkedin.com/"
+                  href="https://www.linkedin.com/in/santiago-g-cossio/"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="LinkedIn"
@@ -111,7 +111,7 @@ function About() {
                 </a>
 
                 <a
-                  href="https://github.com/"
+                  href="https://github.com/SantiagoCossio"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="GitHub"
