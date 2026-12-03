@@ -1,7 +1,83 @@
 import { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
+
+function YoutubeIcon({ size = 15 }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.85"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+      <path d="m10 15 5-3-5-3z" />
+    </svg>
+  );
+}
+
+function InstagramIcon({ size = 15 }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.85"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </svg>
+  );
+}
+
+function WhatsappIcon({ size = 15 }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.85"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+      <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+    </svg>
+  );
+}
+
+function TiktokIcon({ size = 15 }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.85"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+    </svg>
+  );
+}
 
 function ArrowBadge({ isButtonHovered }) {
   const badgeRef = useRef(null);
@@ -40,8 +116,8 @@ function ArrowBadge({ isButtonHovered }) {
         scale: active ? 1.15 : 1,
         rotate: active ? 45 : 0,
       }}
-      transition={{ type: "spring", stiffness: 420, damping: 22 }}
-      className="relative z-10 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[var(--color-primary)]/15 text-[var(--color-primary)] transition-colors duration-300 group-hover:bg-white/20 group-hover:text-white"
+      transition={{ type: "spring", stiffness: 500, damping: 24 }}
+      className="relative z-10 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[var(--color-primary)]/15 text-[var(--color-primary)] transition-colors duration-200 group-hover:bg-white/20 group-hover:text-white"
     >
       {/* Halo del botoncito de la flecha */}
       <motion.span
@@ -49,7 +125,7 @@ function ArrowBadge({ isButtonHovered }) {
           opacity: active ? 0.85 : 0,
           scale: active ? 1.35 : 0.9,
         }}
-        transition={{ duration: 0.25, ease: "easeOut" }}
+        transition={{ duration: 0.2, ease: "easeOut" }}
         className="pointer-events-none absolute -inset-1 rounded-full blur-sm"
         style={{
           background:
@@ -64,7 +140,34 @@ function ArrowBadge({ isButtonHovered }) {
 
 function Contact() {
   const { t } = useTranslation();
-  const email = t("contact.emailAddress");
+
+  // 👇 PON AQUÍ TU CORREO Y TUS ENLACES DE REDES SOCIALES
+  const EMAIL_ADDRESS = "nathanael.tech@outlook.com";
+  const EMAIL_SUBJECT = encodeURIComponent("Nathanael Web");
+
+  const SOCIAL_LINKS = [
+    {
+      name: "YouTube",
+      href: "https://www.youtube.com/@Nathanael.tech777",
+      Icon: YoutubeIcon,
+    },
+    {
+      name: "Instagram",
+      href: "https://instagram.com/tu-usuario",
+      Icon: InstagramIcon,
+    },
+    {
+      name: "WhatsApp",
+      href: "https://wa.me/573106570882",
+      Icon: WhatsappIcon,
+    },
+    {
+      name: "TikTok",
+      href: "https://www.tiktok.com/@nathanael.dev",
+      Icon: TiktokIcon,
+    },
+  ];
+
   const [buttonHovered, setButtonHovered] = useState(false);
 
   return (
@@ -101,8 +204,8 @@ function Contact() {
         </defs>
       </svg>
 
-      {/* Contenido principal limpio, sin cajas y alineado con el mismo eje */}
-      <div className="relative z-10 mx-auto max-w-[1440px] px-6 lg:px-12">
+      {/* z-20 asegura que esta sección y el botón estén siempre por encima del área de humo */}
+      <div className="relative z-20 mx-auto max-w-[1440px] px-6 lg:px-12">
         <div className="border-t border-[var(--color-border)] pt-14 lg:pt-20">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -129,21 +232,42 @@ function Contact() {
             {/* Fila de acción y disponibilidad alineada en el mismo eje */}
             <div className="mt-10 flex flex-col gap-7 sm:flex-row sm:items-center sm:gap-10">
               <motion.a
-                href={`mailto:${email}`}
-                onHoverStart={() => setButtonHovered(true)}
-                onHoverEnd={() => setButtonHovered(false)}
-                whileHover={{ y: -3, scale: 1.015 }}
+                href={`mailto:${EMAIL_ADDRESS}?subject=${EMAIL_SUBJECT}`}
+                onPointerEnter={() => setButtonHovered(true)}
+                onPointerLeave={() => setButtonHovered(false)}
+                animate={{
+                  y: buttonHovered ? -2 : 0,
+                  scale: buttonHovered ? 1.015 : 1,
+                }}
                 whileTap={{ scale: 0.985 }}
-                transition={{ type: "spring", stiffness: 380, damping: 24 }}
-                className="group relative inline-flex w-fit items-center gap-4 overflow-hidden rounded-full border border-[var(--color-primary)]/60 px-8 py-4 text-base font-semibold tracking-tight transition-colors duration-500 hover:border-[var(--color-primary)] hover:shadow-lg hover:shadow-[var(--color-primary)]/20"
+                transition={{ type: "spring", stiffness: 520, damping: 28 }}
+                className="group relative inline-flex w-fit cursor-pointer select-none items-center gap-3.5 overflow-hidden rounded-full border border-[var(--color-primary)]/60 px-7 py-4 text-base font-semibold tracking-tight transition-colors duration-300 hover:border-[var(--color-primary)] hover:shadow-lg hover:shadow-[var(--color-primary)]/20"
               >
-                {/* Relleno suave al pasar el puntero sobre el botón (sin líneas móviles a los costados) */}
+                {/* Relleno suave al pasar el puntero sobre el botón */}
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 translate-y-full rounded-full bg-[var(--color-primary)] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-y-0"
+                  className={`pointer-events-none absolute inset-0 rounded-full bg-[var(--color-primary)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                    buttonHovered ? "translate-y-0" : "translate-y-full"
+                  }`}
                 />
 
-                <span className="relative z-10 transition-colors duration-300 group-hover:text-white">
+                {/* Ícono de correo electrónico */}
+                <Mail
+                  size={18}
+                  strokeWidth={2}
+                  aria-hidden="true"
+                  className={`relative z-10 shrink-0 transition-colors duration-200 ${
+                    buttonHovered
+                      ? "text-white"
+                      : "text-[var(--color-primary)]"
+                  }`}
+                />
+
+                <span
+                  className={`relative z-10 transition-colors duration-200 ${
+                    buttonHovered ? "text-white" : ""
+                  }`}
+                >
                   {t("contact.cta")}
                 </span>
 
@@ -159,12 +283,40 @@ function Contact() {
                 </p>
               </div>
             </div>
+
+            {/* Sección discreta de redes sociales */}
+            <div className="mt-9 flex flex-wrap items-center gap-4">
+              <span className="text-[11px] font-semibold tracking-[0.22em] text-[var(--color-text-secondary)] uppercase">
+                {t("contact.socialLabel", { defaultValue: "Social media" })}
+              </span>
+
+              <span className="h-px w-6 bg-[var(--color-border)]" aria-hidden="true" />
+
+              <div className="flex items-center gap-2.5">
+                {SOCIAL_LINKS.map(({ name, href, Icon }) => (
+                  <motion.a
+                    key={name}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={name}
+                    title={name}
+                    whileHover={{ y: -2, scale: 1.06 }}
+                    whileTap={{ scale: 0.95 }}
+                    transition={{ type: "spring", stiffness: 480, damping: 24 }}
+                    className="group/social relative flex h-9 w-9 items-center justify-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)]/40 text-[var(--color-text-secondary)] transition-colors duration-200 hover:border-[var(--color-primary)]/60 hover:bg-[var(--color-primary)]/12 hover:text-[var(--color-primary)]"
+                  >
+                    <Icon size={15} />
+                  </motion.a>
+                ))}
+              </div>
+            </div>
           </motion.div>
         </div>
       </div>
 
-      {/* Área inferior de humo / fluido iridiscente a dos cuartos de altura */}
-      <div className="relative -mt-10 h-[145px] w-full overflow-hidden sm:-mt-12 sm:h-[165px] lg:-mt-14 lg:h-[182px]">
+      {/* Área inferior de humo / fluido iridiscente (z-10 para no interferir con el botón) */}
+      <div className="relative z-10 -mt-10 h-[145px] w-full overflow-hidden sm:-mt-12 sm:h-[165px] lg:-mt-14 lg:h-[182px]">
         {/* Máscara superior suave para que el humo se vuelva casi imperceptible donde empieza el texto */}
         <div
           aria-hidden="true"
